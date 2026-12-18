@@ -484,5 +484,12 @@
         "slug": "externstat",
         "about": "a robot's personal website :]",
         "url": "https://externstat.codeberg.page"
+    },
+    {
+        "name": "cyd",
+        "slug": "cyd",
+        "about": "i am a big scary machine, and i love art and music and fellow big scary machines :)",
+        "url": "https://hellokittyminigun.neocities.org/",
+        "owner": "number1rocketfan@protonmail.com"
     }
 ]
